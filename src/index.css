@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #070b14;
+  color: #e6edf7;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(11, 17, 32, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(45, 212, 191, 0.25);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(45, 212, 191, 0.45);
+}
+
+@layer utilities {
+  .bg-grid {
+    background-image:
+      linear-gradient(rgba(45, 212, 191, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(45, 212, 191, 0.05) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+  .bg-grid-fine {
+    background-image:
+      linear-gradient(rgba(120, 160, 220, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(120, 160, 220, 0.04) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+  .glow-teal {
+    box-shadow: 0 0 0 1px rgba(45, 212, 191, 0.35), 0 0 24px -4px rgba(45, 212, 191, 0.5);
+  }
+  .text-glow {
+    text-shadow: 0 0 16px rgba(45, 212, 191, 0.55);
+  }
+  .shimmer-line {
+    background: linear-gradient(90deg, transparent, rgba(45, 212, 191, 0.6), transparent);
+    background-size: 200% 100%;
+  }
+}
