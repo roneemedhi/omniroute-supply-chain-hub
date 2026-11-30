@@ -2,7 +2,8 @@
 
 > **IoT-driven micro-fulfillment routing and real-time warehouse logistics command hub.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://omniroute-operations-fghh.bolt.host/)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **OmniRoute** provides supply-chain and quick-commerce operations teams with real-time visibility into micro-fulfillment center (MFC) capacity, IoT telemetry alerts, and dynamic order routing.
